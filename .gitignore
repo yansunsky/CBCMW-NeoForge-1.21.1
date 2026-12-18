@@ -51,9 +51,10 @@ repo/
 # They are copied from a real game install and must never be committed.
 libs/
 
-# Documentation, migration logs, analysis reports and plans.
-# Kept out of version control on purpose — see docs/README.md.
-docs/
+# Private documentation, migration logs, analysis reports and plans stay local.
+# Only the curated, public handoff notes under docs/public/ are tracked.
+docs/*
+!docs/public/
 
 # Architectury leftovers from the 1.20.1 tree (harmless if absent).
 .architectury-transformer/
