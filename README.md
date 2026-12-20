@@ -3,7 +3,7 @@
 CBC Modern Warfare 的 Minecraft **1.21.1 / NeoForge** 移植分支：把原先面向 1.20.1 Forge 的现代火炮附属迁移到 NeoForge 单平台。它建立在 [Create Big Cannons](https://github.com/rbasamoyai/CreateBigCannons)（下称 CBC）之上，内容涵盖中口径炮、转管炮、弹药装配、机炮弹药与弹鼓、燃烧剂、烟雾弹配方及反应装甲等。
 
 > [!IMPORTANT]
-> **维护状态：维护者目前暂停主动维护，没有继续推进的排期。** 这不是功能完整的正式发行版，也不应被视为仍在活跃开发的项目。欢迎社区补全、提交 Pull Request，或 fork 后继续维护；维护者不保证回复时限、PR 合并或后续发版。仓库的 Issues / Discussions 当前未启用。
+> **维护状态：维护者目前暂停主动维护，没有继续推进的排期。** 这不是功能完整的正式发行版，也不应被视为仍在活跃开发的项目。欢迎社区补全、提交 Pull Request，或 fork 后继续维护；维护者不保证回复时限、PR 合并或后续发版。仓库的 Issues / Discussions 当前已启用。
 >
 > 想接着做，请先看 **[当前状态与功能清单](docs/public/STATUS.md)**、**[后续路线](docs/public/ROADMAP.md)** 和 **[测试记录与人工验收清单](docs/public/TESTING.md)**。给 AI 编程助手的工程约定单独放在 **[AGENTS.md](AGENTS.md)**。
 
